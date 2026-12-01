@@ -1,13 +1,13 @@
 export const siteConfig = {
   name: 'CamPower',
   locale: 'fr',
-  applicationUrl: 'https://cam-power.net/',
+  applicationUrl: 'https://campowers.net/',
   playStoreUrl: 'https://play.google.com/store/apps/details?id=com.campower&hl=fr',
   appStoreUrl: 'https://apps.apple.com/app/campower/id6812945656',
   linkedInUrl: 'https://www.linkedin.com/company/campower/',
   facebookUrl: 'https://www.facebook.com/people/CamPower/61591516614513/',
   tiktokUrl: 'https://www.tiktok.com/@campower8',
-  email: 'contact@cam-power.net',
+  email: 'contact@campowers.net',
 } as const;
 
 export type SocialNetwork = 'facebook' | 'tiktok' | 'linkedin';

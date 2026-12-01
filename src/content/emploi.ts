@@ -52,7 +52,7 @@ export const guidesFr: Record<GuideKey, GuideContent> = {
           'Les entreprises publient leurs offres d’emploi directement dans CamPower. Chaque offre indique la ville et le type de contrat proposés. Pour les consulter et y répondre, il suffit d’ouvrir CamPower et de vous connecter.',
         ],
         steps: [
-          { label: 'Ouvrez CamPower', text: 'Sur cam-power.net, ou dans l’application Android ou iPhone.' },
+          { label: 'Ouvrez CamPower', text: 'Sur campowers.net, ou dans l’application Android ou iPhone.' },
           { label: 'Créez votre profil', text: 'Votre parcours, vos compétences et votre ville : les recruteurs vous trouvent plus facilement.' },
           { label: 'Consultez les offres', text: 'Parcourez les offres publiées par les entreprises et suivez celles qui vous intéressent.' },
           { label: 'Postulez et échangez', text: 'Répondez aux offres qui vous correspondent et discutez avec le recruteur.' },
@@ -99,7 +99,7 @@ export const guidesFr: Record<GuideKey, GuideContent> = {
         {
           question: 'Où trouver des offres d’emploi au Cameroun ?',
           answer:
-            'Sur CamPower. Ouvrez cam-power.net ou l’application Android ou iPhone, connectez-vous et consultez les offres publiées par les entreprises.',
+            'Sur CamPower. Ouvrez campowers.net ou l’application Android ou iPhone, connectez-vous et consultez les offres publiées par les entreprises.',
         },
         {
           question: 'Faut-il un compte pour voir les offres ?',

@@ -103,9 +103,9 @@ export const aideFr: AideContent = {
       {
         question: 'Où puis-je accéder à CamPower ?',
         answer: 'L’application est accessible à l’adresse ',
-        link: { label: 'cam-power.net', href: siteConfig.applicationUrl },
+        link: { label: 'campowers.net', href: siteConfig.applicationUrl },
         after: '.',
-        terms: 'où accéder campower application compte accès cam-power.net',
+        terms: 'où accéder campower application compte accès campowers.net',
       },
       {
         question: 'Une application Android est-elle disponible ?',

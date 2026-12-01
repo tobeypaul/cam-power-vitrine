@@ -5,7 +5,7 @@ export const contactFr: ContactContent = {
   meta: {
     title: 'Contact — Écrire à CamPower',
     description:
-      'Écrivez à CamPower à contact@cam-power.net pour une assistance, une question de professionnel ou d’entreprise. L’adresse est la même pour tous les motifs.',
+      'Écrivez à CamPower à contact@campowers.net pour une assistance, une question de professionnel ou d’entreprise. L’adresse est la même pour tous les motifs.',
   },
   hero: {
     eyebrow: 'Contact',

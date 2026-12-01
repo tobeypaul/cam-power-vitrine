@@ -1,0 +1,17 @@
+# CamPower Site Vitrine — the site moved from site.cam-power.net to site.campowers.net.
+#
+# Put this file, alone, at the root of site.cam-power.net once the new site is live.
+# Every old address answers "301 Moved Permanently" and points at the same path
+# on the new domain, so visitors land on the right page and search engines move
+# what they know about each page to the new address.
+# Keep it in place for at least a year.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^ https://site.campowers.net%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# Fallback when mod_rewrite is missing. The path is kept here too.
+<IfModule !mod_rewrite.c>
+  Redirect permanent / https://site.campowers.net/
+</IfModule>

@@ -25,7 +25,7 @@ export const conditionsEn: ConditionsContent = {
     outsideLabel: 'They do not define',
     outsideTitle: 'The contractual terms of the CamPower platform or app',
     outsideText:
-      'The general terms of use (CGU) of the platform are published in French at https://cam-power.net/cgu. The version consulted on 7 October 2026 has been in force since 21 July 2026. It covers, among other things, accounts, profiles, offers, short missions, published content, messaging and subscriptions. Acceptance is provided for when an account is created. This website does not repeat those obligations.',
+      'The general terms of use (CGU) of the platform are published in French at https://campowers.net/cgu. The version consulted on 7 October 2026 has been in force since 21 July 2026. It covers, among other things, accounts, profiles, offers, short missions, published content, messaging and subscriptions. Acceptance is provided for when an account is created. This website does not repeat those obligations.',
   },
   purpose: {
     title: 'A public website with information about CamPower',
@@ -76,8 +76,8 @@ export const conditionsEn: ConditionsContent = {
     title: 'When you leave the public website',
     lead: 'The site may take you to other places. Those that are not CamPower apply their own terms.',
     destinations: [
-      { title: 'CamPower app', text: 'cam-power.net' },
-      { title: 'Platform CGU', text: 'cam-power.net/cgu' },
+      { title: 'CamPower app', text: 'campowers.net' },
+      { title: 'Platform CGU', text: 'campowers.net/cgu' },
       { title: 'Google Play', text: 'The app listing' },
       { title: 'App Store', text: 'The app listing' },
       { title: 'Facebook', text: 'CamPower’s page' },
@@ -88,7 +88,7 @@ export const conditionsEn: ConditionsContent = {
     appTitle: 'The app is still CamPower',
     appParagraphs: [
       'The CamPower app is part of the CamPower product. The fact that it falls outside these terms does not present it as a service unrelated to CamPower.',
-      'Opening it from the public website does not mean that these terms set the app’s rules. Choosing “Access CamPower” does not mean accepting the general terms of use published at https://cam-power.net/cgu.',
+      'Opening it from the public website does not mean that these terms set the app’s rules. Choosing “Access CamPower” does not mean accepting the general terms of use published at https://campowers.net/cgu.',
     ],
   },
   availability: {

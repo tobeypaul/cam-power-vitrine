@@ -136,7 +136,7 @@ export const mentionsFr: MentionsContent = {
       text: 'Les mentions de la plateforme indiquent que CamPower traite des données personnelles pour fournir et améliorer les services, et qu’un utilisateur peut exercer des droits d’accès, de rectification et de suppression à contact@campower.cm. Le Site Vitrine décrit ses propres limites sur sa page Confidentialité. La source publiée pour les traitements de l’application reste les conditions générales d’utilisation. Cette page ne recopie pas ces textes.',
       links: [
         { href: '/confidentialite/', label: 'Confidentialité du Site Vitrine' },
-        { href: 'https://cam-power.net/cgu', label: 'https://cam-power.net/cgu' },
+        { href: 'https://campowers.net/cgu', label: 'https://campowers.net/cgu' },
       ],
     },
     {
@@ -165,15 +165,15 @@ export const mentionsFr: MentionsContent = {
       {
         title: 'Conditions de la plateforme',
         text: 'Source actuelle des conditions et des informations de confidentialité de l’application. Cette page ne la remplace pas.',
-        href: 'https://cam-power.net/cgu',
-        pathLabel: 'cam-power.net/cgu',
+        href: 'https://campowers.net/cgu',
+        pathLabel: 'campowers.net/cgu',
         cta: 'Ouvrir les CGU',
       },
       {
         title: 'Mentions de la plateforme',
         text: 'Source consultée pour les mentions de l’application. Cette page du Site Vitrine ne la recopie pas.',
-        href: 'https://cam-power.net/mentions-legales',
-        pathLabel: 'cam-power.net/mentions-legales',
+        href: 'https://campowers.net/mentions-legales',
+        pathLabel: 'campowers.net/mentions-legales',
         cta: 'Ouvrir les mentions',
       },
     ],

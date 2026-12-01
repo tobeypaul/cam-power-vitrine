@@ -53,7 +53,7 @@ export const guidesEn: Record<GuideKey, GuideContent> = {
           'Companies post their job offers directly on CamPower. Each offer shows the city and the type of contract. To read them and apply, just open CamPower and sign in.',
         ],
         steps: [
-          { label: 'Open CamPower', text: 'At cam-power.net, or in the Android or iPhone app.' },
+          { label: 'Open CamPower', text: 'At campowers.net, or in the Android or iPhone app.' },
           { label: 'Create your profile', text: 'Your background, your skills and your city: recruiters find you more easily.' },
           { label: 'Browse offers', text: 'Look through the offers companies post and follow the ones you like.' },
           { label: 'Apply and talk', text: 'Respond to the offers that match you and chat with the recruiter.' },
@@ -99,7 +99,7 @@ export const guidesEn: Record<GuideKey, GuideContent> = {
       items: [
         {
           question: 'Where can I find job offers in Cameroon?',
-          answer: 'On CamPower. Open cam-power.net or the Android or iPhone app, sign in and browse the offers companies have posted.',
+          answer: 'On CamPower. Open campowers.net or the Android or iPhone app, sign in and browse the offers companies have posted.',
         },
         {
           question: 'Do I need an account to see the offers?',

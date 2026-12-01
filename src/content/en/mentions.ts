@@ -124,7 +124,7 @@ export const mentionsEn: MentionsContent = {
       text: 'The platform’s legal notice states that CamPower processes personal data to provide and improve its services, and that a user can exercise rights of access, rectification and deletion at contact@campower.cm. The public website describes its own limits on its Privacy page. The published source for the app’s processing remains the general terms of use. This page does not reproduce those texts.',
       links: [
         { href: routes.confidentialite.en, label: 'Privacy on the public website' },
-        { href: 'https://cam-power.net/cgu', label: 'https://cam-power.net/cgu' },
+        { href: 'https://campowers.net/cgu', label: 'https://campowers.net/cgu' },
       ],
     },
     {
@@ -153,15 +153,15 @@ export const mentionsEn: MentionsContent = {
       {
         title: 'Platform terms',
         text: 'The current source for the app’s terms and privacy information, in French. This page does not replace it.',
-        href: 'https://cam-power.net/cgu',
-        pathLabel: 'cam-power.net/cgu',
+        href: 'https://campowers.net/cgu',
+        pathLabel: 'campowers.net/cgu',
         cta: 'Open the CGU',
       },
       {
         title: 'Platform legal notice',
         text: 'The source consulted for the app’s legal notice, in French. This page of the public website does not copy it.',
-        href: 'https://cam-power.net/mentions-legales',
-        pathLabel: 'cam-power.net/mentions-legales',
+        href: 'https://campowers.net/mentions-legales',
+        pathLabel: 'campowers.net/mentions-legales',
         cta: 'Open the legal notice',
       },
     ],

@@ -24,7 +24,7 @@ export const conditionsFr: ConditionsContent = {
     outsideLabel: 'Elles ne définissent pas',
     outsideTitle: 'Les conditions contractuelles de la plateforme ou de l’application CamPower',
     outsideText:
-      'Les conditions générales d’utilisation de la plateforme sont publiées à l’adresse https://cam-power.net/cgu. La version consultée le 7 octobre 2026 est en vigueur depuis le 21 juillet 2026. Elle traite notamment des comptes, des profils, des offres, des petites missions, des contenus publiés, de la messagerie et des abonnements. L’acceptation y est prévue lors de la création d’un compte. Ce site ne reprend pas ces obligations.',
+      'Les conditions générales d’utilisation de la plateforme sont publiées à l’adresse https://campowers.net/cgu. La version consultée le 7 octobre 2026 est en vigueur depuis le 21 juillet 2026. Elle traite notamment des comptes, des profils, des offres, des petites missions, des contenus publiés, de la messagerie et des abonnements. L’acceptation y est prévue lors de la création d’un compte. Ce site ne reprend pas ces obligations.',
   },
   purpose: {
     title: 'Un site public d’information sur CamPower',
@@ -75,8 +75,8 @@ export const conditionsFr: ConditionsContent = {
     title: 'Lorsque vous quittez le Site Vitrine',
     lead: 'Le site peut vous conduire vers d’autres surfaces. Celles qui ne sont pas CamPower appliquent leurs propres conditions.',
     destinations: [
-      { title: 'Application CamPower', text: 'cam-power.net' },
-      { title: 'CGU de la plateforme', text: 'cam-power.net/cgu' },
+      { title: 'Application CamPower', text: 'campowers.net' },
+      { title: 'CGU de la plateforme', text: 'campowers.net/cgu' },
       { title: 'Google Play', text: 'La fiche de l’application' },
       { title: 'App Store', text: 'La fiche de l’application' },
       { title: 'Facebook', text: 'La page de CamPower' },
@@ -89,7 +89,7 @@ export const conditionsFr: ConditionsContent = {
     appTitle: 'L’application reste CamPower',
     appParagraphs: [
       'L’application CamPower est une surface du produit CamPower. Le fait qu’elle se trouve hors de ces conditions ne la présente pas comme un service étranger à CamPower.',
-      'Y accéder depuis le Site Vitrine ne signifie pas que ces conditions définissent les règles de l’application. Choisir « Accéder à CamPower » n’emporte pas acceptation des conditions générales d’utilisation publiées à l’adresse https://cam-power.net/cgu.',
+      'Y accéder depuis le Site Vitrine ne signifie pas que ces conditions définissent les règles de l’application. Choisir « Accéder à CamPower » n’emporte pas acceptation des conditions générales d’utilisation publiées à l’adresse https://campowers.net/cgu.',
     ],
   },
   availability: {

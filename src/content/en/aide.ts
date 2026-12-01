@@ -105,9 +105,9 @@ export const aideEn: AideContent = {
       {
         question: 'Where can I access CamPower?',
         answer: 'The application is available at ',
-        link: { label: 'cam-power.net', href: siteConfig.applicationUrl },
+        link: { label: 'campowers.net', href: siteConfig.applicationUrl },
         after: '.',
-        terms: 'where access campower application app account cam-power.net',
+        terms: 'where access campower application app account campowers.net',
       },
       {
         question: 'Is there an Android app?',

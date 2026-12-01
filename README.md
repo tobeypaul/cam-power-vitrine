@@ -111,7 +111,7 @@ On 10 November 2026 the Owner added the informal sector as a service: restaurant
 
 ## Application boundary
 
-Calls to action labelled **Accéder à CamPower** go to `https://cam-power.net/`.
+Calls to action labelled **Accéder à CamPower** go to `https://campowers.net/`.
 
 The Google Play listing is `https://play.google.com/store/apps/details?id=com.campower&hl=fr`.
 
@@ -127,7 +127,7 @@ Copy `.env.example` if you need a local override.
 
 `SITE_URL` is the public origin of this marketing site. It is used for the canonical URL, `hreflang` links, Open Graph tags, and the sitemap. Set it before a production build.
 
-Do not set `SITE_URL` to `https://cam-power.net/`. That address is the application, not this site.
+Do not set `SITE_URL` to `https://campowers.net/`. That address is the application, not this site.
 
 If `SITE_URL` is omitted, those links are written as root-relative paths and no sitemap is generated.
 
@@ -145,10 +145,10 @@ BASE_PATH=/ SITE_URL=https://your-subdomain.example npm run build
 
 Upload the contents of `dist/`. Each page is a folder with an `index.html`, so the server must serve `index.html` for directory requests, which Apache and Nginx do by default.
 
-The live subdomain is `https://site.cam-power.net`:
+The live subdomain is `https://site.campowers.net`:
 
 ```bash
-BASE_PATH=/ SITE_URL=https://site.cam-power.net npm run build
+BASE_PATH=/ SITE_URL=https://site.campowers.net npm run build
 ```
 
 Error pages, all bilingual, `noindex` and left out of the sitemap:
@@ -169,7 +169,7 @@ Open `.htaccess` on the server and remove the `# ` at the start of the ten maint
 
 ## Search engines
 
-- Sitemap: `https://site.cam-power.net/sitemap-index.xml`, listed in `robots.txt`. Submit it in Google Search Console and Bing Webmaster Tools.
+- Sitemap: `https://site.campowers.net/sitemap-index.xml`, listed in `robots.txt`. Submit it in Google Search Console and Bing Webmaster Tools.
 - Verification by meta tag: set `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` to the content values before building.
 - Verification by file: put the file Google or Bing provides (for example `google1234abcd.html`) in `public/` and rebuild.
 - Verification by DNS TXT record needs no change to the site.
@@ -177,8 +177,9 @@ Open `.htaccess` on the server and remove the `# ` at the start of the ten maint
 - The 404 page is `noindex` and is left out of the sitemap.
 - Structured data (`src/lib/site.ts`, `structuredDataGraph`): Organization and WebSite always point at the home page. Every page has a WebPage node. The home page adds MobileApplication. Inner pages add a BreadcrumbList. Aide/Help adds an FAQPage built from its questions. `noindex` pages carry no structured data.
 - Meta descriptions stay at 160 characters or fewer so results do not cut them off.
-- `.htaccess` redirects `www.site.cam-power.net` to `site.cam-power.net` and sends HSTS. The http → https redirect is commented out until it is tested behind the hosting proxy; see the note in the file.
-- The GitHub Pages copy is a preview. Its workflow sets `SITE_NOINDEX=true`, so every page there is `noindex` and `robots.txt` lists no sitemap. Only `site.cam-power.net` should be indexed.
+- `.htaccess` redirects `www.site.campowers.net` to `site.campowers.net` and sends HSTS. The http → https redirect is commented out until it is tested behind the hosting proxy; see the note in the file.
+- The site moved from `site.cam-power.net` to `site.campowers.net`. Upload `deploy/old-domain/.htaccess`, alone, to the root of the old subdomain: it answers 301 for every page and keeps the path, so `/emploi-cameroun/` goes to the same page on the new domain. In Google Search Console, verify `site.campowers.net` as a new property, submit its sitemap, then use **Settings → Change of address** on the old property. Keep the redirect for at least a year.
+- The GitHub Pages copy is a preview. Its workflow sets `SITE_NOINDEX=true`, so every page there is `noindex` and `robots.txt` lists no sitemap. Only `site.campowers.net` should be indexed.
 
 ## Architecture notes
 

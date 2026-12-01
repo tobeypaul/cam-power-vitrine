@@ -6,7 +6,7 @@ export const contactEn: ContactContent = {
   meta: {
     title: 'Contact — Write to CamPower',
     description:
-      'Write to CamPower at contact@cam-power.net for support, or a question as a professional or a company. The address is the same whatever your reason.',
+      'Write to CamPower at contact@campowers.net for support, or a question as a professional or a company. The address is the same whatever your reason.',
   },
   hero: {
     eyebrow: 'Contact',
