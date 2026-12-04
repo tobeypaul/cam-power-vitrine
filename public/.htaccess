@@ -1,4 +1,4 @@
-# CamPower Site Vitrine — Apache rules for the root of site.campowers.net.
+# CamPower Site Vitrine — Apache rules for the root of job.campowers.net.
 
 ErrorDocument 403 /erreur/403/index.html
 ErrorDocument 404 /404.html
@@ -7,12 +7,12 @@ ErrorDocument 502 /erreur/503/index.html
 ErrorDocument 503 /maintenance/index.html
 ErrorDocument 504 /erreur/503/index.html
 
-# One address per page: send www.site.campowers.net to site.campowers.net.
+# One address per page: send www.job.campowers.net to job.campowers.net.
 # Safe behind the hosting proxy because it only looks at the host name.
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteCond %{HTTP_HOST} ^www\.site\.campowers\.net$ [NC]
-  RewriteRule ^ https://site.campowers.net%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^www\.job\.campowers\.net$ [NC]
+  RewriteRule ^ https://job.campowers.net%{REQUEST_URI} [R=301,L]
 </IfModule>
 
 # Tell browsers to use HTTPS only. Browsers ignore this header on plain http.
@@ -25,12 +25,12 @@ ErrorDocument 504 /erreur/503/index.html
 # to Apache over plain http and does not send X-Forwarded-Proto, this rule
 # would redirect forever. Prefer the host panel's "Force HTTPS" switch.
 # Otherwise remove the "# " from the four lines below, then check that
-# `curl -I http://site.campowers.net/` answers 301 and
-# `curl -I https://site.campowers.net/` answers 200.
+# `curl -I http://job.campowers.net/` answers 301 and
+# `curl -I https://job.campowers.net/` answers 200.
 # <IfModule mod_rewrite.c>
 #   RewriteCond %{HTTPS} !=on
 #   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
-#   RewriteRule ^ https://site.campowers.net%{REQUEST_URI} [R=301,L]
+#   RewriteRule ^ https://job.campowers.net%{REQUEST_URI} [R=301,L]
 # </IfModule>
 
 # Maintenance mode is OFF.
